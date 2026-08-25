@@ -1,0 +1,19 @@
+# Obsidian
+.obsidian/
+.obsidian workspace.json
+.obsidian/workspace.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temp
+*.tmp
+*.bak
